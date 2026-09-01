@@ -137,7 +137,8 @@
 | 7 | [Song 07](https://www.youtube.com/watch?v=Snof0wWI1GU) |
 | 8 | [Song 08](https://www.youtube.com/watch?v=ctRKwDf8fDI) |
 | 9 | [Song 09](https://www.youtube.com/watch?v=W3W6RW-HNXQ) |
-| 10 | [Playlist](https://youtube.com/playlist?list=PLsuLgz7ulevQoP0J_F3TaBPsWwwQNcppj&si=SeXrZLjUIzxFoOr6) |
+| 10 | [Song 10](https://www.youtube.com/watch?v=JgjJuYNEn7s) |
+| 11 | [Song 11]() |
 
 ---
 
