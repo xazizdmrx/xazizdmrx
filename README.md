@@ -122,26 +122,6 @@
   </tr>
 </table>
 
----
-
-## 🎧 Favorite Songs
-
-| # | Link |
-|---:|---|
-| 1 | [Song 01](https://www.youtube.com/watch?v=4IcvHlK0SZA) |
-| 2 | [Song 02](https://www.youtube.com/watch?v=7HtyYGoX4MM) |
-| 3 | [Song 03 - starts at 18:13](https://youtu.be/9wVfmJ9D2xk?si=0civ9NQZqPRoo9xe&t=1093) |
-| 4 | [Song 04](https://www.youtube.com/watch?v=eW17THxYmNI) |
-| 5 | [Song 05](https://www.youtube.com/watch?v=Z8YDKH_0nZk) |
-| 6 | [Song 06](https://www.youtube.com/watch?v=Q7NEddtWbBA) |
-| 7 | [Song 07](https://www.youtube.com/watch?v=Snof0wWI1GU) |
-| 8 | [Song 08](https://www.youtube.com/watch?v=ctRKwDf8fDI) |
-| 9 | [Song 09](https://www.youtube.com/watch?v=W3W6RW-HNXQ) |
-| 10 | [Song 10](https://www.youtube.com/watch?v=JgjJuYNEn7s) |
-| 11 | [Song 11](https://www.youtube.com/watch?v=-UUSUrr6zyo) |
-
----
-
 ## 📊 GitHub Stats
 
 <p align="center">
