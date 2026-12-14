@@ -120,6 +120,14 @@
       </p>
     </td>
   </tr>
+  <tr>
+    <td colspan="2">
+      <h3>🔑 <a href="https://github.com/xazizdmrx/gercek-rastgele-sifre">True Random Password</a></h3>
+      <p>
+        Offline Windows password generator in C / Win32. Mixes CPU hardware RNG, timing jitter, thermal sensors and mouse movement into a SHA-256 pool, so no single entropy source has to be trusted.
+      </p>
+    </td>
+  </tr>
 </table>
 
 ## 📊 GitHub Stats
